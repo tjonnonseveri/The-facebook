@@ -1,0 +1,82 @@
+@import url("https://fonts.googleapis.com/css2?family=Source+Code+Pro:ital,wght@0,200..900;1,200..900&display=swap");
+
+* {
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family: "Source Code Pro";
+	color: white;
+}
+
+header {
+	background-color: #3b5998;
+}
+
+main {
+	display: flex;
+	padding: 4px;
+	gap: 4px;
+}
+
+.nav-TF {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 20px;
+	padding: 10px 20px;
+}
+
+.head-TF {
+	display: flex;
+	align-items: center;
+	justify-content: stretch;
+}
+
+.left-main-TF {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+.QSearch {
+	color: black;
+}
+
+.pub-img {
+	width: 100%;
+	height: auto;
+}
+
+.link-info,
+.search,
+.pub {
+	border: black 1px dashed;
+}
+
+.link-info {
+	color: #538adc;
+}
+
+h2 {
+	background-color: #3b5998;
+	font-weight: initial;
+}
+
+button {
+	background-color: #538adc;
+	border: black 1px solid;
+	color: white;
+	padding: 5px 10px;
+}
+
+section {
+	border: #3b5998 1px solid;
+}
+
+.profile-img {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
